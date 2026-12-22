@@ -1,0 +1,21 @@
+{
+  "name": "ally-security",
+  "displayName": "Ally Security",
+  "version": "0.5.4",
+  "description": "Review tabletop reports, check recording uploads, and plan your next incident response exercise in Ally Security.",
+  "author": {
+    "name": "Ally Security",
+    "email": "support@ally.security",
+    "url": "https://ally.security"
+  },
+  "homepage": "https://ally.security",
+  "repository": "https://github.com/ally-security/ally-plugin",
+  "documentationUrl": "https://docs.ally.security/integrations/claude",
+  "supportUrl": "https://docs.ally.security/",
+  "privacyPolicyUrl": "https://www.ally.security/privacy",
+  "termsOfServiceUrl": "https://ally-security.notion.site/ALLY-SECURITY-TERMS-OF-SERVICE-1d99b72ad04e80aa989ae977a6c2376d",
+  "license": "MIT",
+  "keywords": ["tabletop", "incident-response", "security", "exercise", "quest"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

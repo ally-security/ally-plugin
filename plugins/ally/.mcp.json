@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "mcp-ally": {
+      "type": "http",
+      "url": "https://api.app.ally.security/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://api.app.ally.security/api/auth/oauth2/authorize",
+            "tokenUrl": "https://api.app.ally.security/api/auth/oauth2/token",
+            "registrationUrl": "https://api.app.ally.security/api/auth/oauth2/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}

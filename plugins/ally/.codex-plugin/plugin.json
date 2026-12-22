@@ -1,0 +1,51 @@
+{
+  "name": "ally",
+  "version": "0.5.4",
+  "description": "Review Ally Security tabletop reports and prepare incident response exercises in your workspace.",
+  "author": {
+    "name": "Ally Security",
+    "email": "support@ally.security",
+    "url": "https://ally.security"
+  },
+  "homepage": "https://ally.security",
+  "repository": "https://github.com/ally-security/ally-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ally",
+    "security",
+    "mcp",
+    "tabletop",
+    "incident-response",
+    "quest",
+    "scenario-design",
+    "cyber-crisis",
+    "facilitation",
+    "mitre-attack"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Ally Security",
+    "shortDescription": "Plan and review cyber drills",
+    "longDescription": "Security teams can review tabletop reports, check recording status and explore published scenarios. Facilitators can create draft Quest exercises and edit their titles or scenarios. With the right workspace permissions, you can also import recordings, correct reports and restore original sections. Restoring an entire report discards all corrections. Sign in with an Ally account that has access to an eligible workspace. Your role in each workspace determines what you can see and change.",
+    "developerName": "Ally Security",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://ally.security",
+    "privacyPolicyURL": "https://www.ally.security/privacy",
+    "termsOfServiceURL": "https://ally-security.notion.site/ALLY-SECURITY-TERMS-OF-SERVICE-1d99b72ad04e80aa989ae977a6c2376d",
+    "defaultPrompt": [
+      "Which Ally workspaces can I access, and what is my role in each?",
+      "Show my three most recent tabletop reports.",
+      "Find a published scenario template for our next exercise."
+    ],
+    "brandColor": "#CF2063",
+    "composerIcon": "./assets/ally.png",
+    "logo": "./assets/ally.png",
+    "supportURL": "https://docs.ally.security/"
+  }
+}
